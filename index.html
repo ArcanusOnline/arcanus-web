@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcanus Online | Servidor de Argentum Online (Sucesor TDS)</title>
+    <meta name="description"
+        content="Jugá Arcanus Online gratis: el servidor de Argentum Online del staff de Tierras del Sur. Motor renovado a +150 FPS, intervalos clásicos, PvP y 0% Pay-to-Win.">
+    <meta name="keywords"
+        content="Arcanus Online, Argentum Online, Tierras del Sur, servidor Argentum Online, descargar Argentum Online, servidores AO 2026, MMORPG 2D argentino, juego RPG gratis PC">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arcanusonline.com/">
+    <meta property="og:title" content="Arcanus Online | Servidor de Argentum Online (Sucesor TDS)">
+    <meta property="og:description"
+        content="El auténtico MMORPG argentino basado en Argentum Online. Mismas mecánicas y esencia de Tierras del Sur con motor renovado a +150 FPS. ¡Descargá gratis!">
+    <meta property="og:image" content="https://arcanusonline.com/img/og-banner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Arcanus Online - Sucesor de Argentum Online y Tierras del Sur">
+    <meta property="og:locale" content="es_AR">
+    <meta name="facebook-domain-verification" content="uf2v1p4u08ghqhwwqwlr00ocghlqx9" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://arcanusonline.com/">
+    <meta name="twitter:title" content="Arcanus Online | Servidor de Argentum Online (Sucesor TDS)">
+    <meta name="twitter:description"
+        content="El auténtico MMORPG argentino basado en Argentum Online. Motor renovado +150 FPS, PvP clásico y 0% Pay-to-Win. ¡Descargá gratis!">
+    <meta name="twitter:image" content="https://arcanusonline.com/img/og-banner.jpg">
+    <meta name="twitter:image:alt" content="Arcanus Online - Sucesor de Argentum Online">
+
+    <!-- SEO Avanzado y Metadatos Adicionales -->
+    <link rel="canonical" href="https://arcanusonline.com/">
+    <meta name="author" content="Arcanus Online Team">
+    <meta name="theme-color" content="#0b0c10">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="Spanish">
+    <meta name="geo.region" content="AR">
+    <meta name="geo.placename" content="Argentina">
+    <meta name="ICBM" content="-34.6037,-58.3816">
+
+    <!-- Hreflang para targeting regional -->
+    <link rel="alternate" hreflang="es" href="https://arcanusonline.com/">
+    <link rel="alternate" hreflang="es-AR" href="https://arcanusonline.com/">
+
+    <!-- Favicon optimizado -->
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <!-- Schema.org (JSON-LD) para Videojuegos -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Arcanus Online",
+      "alternateName": ["Arcanus MMORPG Argentino", "Sucesor de Tierras del Sur", "Juego tipo Argentum Online", "Nuevo Argentum Online 2026", "Argentum Online renovado"],
+      "description": "Arcanus Online: El auténtico MMORPG argentino basado en Argentum Online. Mismas mecánicas, gráficos y esencia de Tierras del Sur con motor gráfico renovado para mejor rendimiento.",
+      "url": "https://arcanusonline.com/",
+      "image": "https://arcanusonline.com/img/og-banner.jpg",
+      "gamePlatform": ["PC", "Windows"],
+      "genre": ["MMORPG", "RPG", "Fantasy", "2D", "Medieval"],
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows 7, Windows 8, Windows 10, Windows 11",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ARS",
+        "description": "Juego 100% gratuito"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Arcanus Online Team",
+        "url": "https://arcanusonline.com",
+        "description": "Staff con experiencia de Tierras del Sur"
+      },
+      "inLanguage": "es",
+      "isFamilyFriendly": "false",
+      "playMode": "MultiPlayer",
+      "datePublished": "2025-08-29",
+      "dateModified": "2026-10-29"
+    }
+    </script>
+
+    <!-- Schema.org para Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Arcanus Online Team",
+      "url": "https://arcanusonline.com",
+      "logo": "https://arcanusonline.com/img/arcanus_logo.png",
+      "sameAs": [
+        "https://discord.com/invite/DYFFeHKyw7",
+        "https://instagram.com/arcanusonline",
+        "https://www.facebook.com/ArcanusOnline/",
+        "https://x.com/ArcanusOnline_",
+        "https://www.youtube.com/@ArcanusOnline",
+        "https://www.twitch.tv/arcanusonline",
+        "https://www.threads.net/@arcanusonline"
+      ]
+    }
+    </script>
+
+    <!-- BUILD:FAQ_SCHEMA -->
+    <!-- Schema.org FAQPage para Rich Snippets -->
+    <script type="application/ld+json">
+    {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "¿Arcanus Online es lo mismo que Argentum Online?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Arcanus Online está basado en Argentum Online y mantiene sus mecánicas, gráficos e intervalos clásicos. Es el sucesor espiritual desarrollado por el staff de Tierras del Sur, con un motor gráfico renovado para mejor rendimiento. Si jugaste AO, te vas a sentir como en casa."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Cómo descargo Arcanus Online gratis?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Podés descargar Arcanus Online completamente gratis desde nuestra página. Ofrecemos el instalador por GitHub, MEGA y MediaFire. Solo descargá, instalá y creá tu cuenta para empezar a jugar en minutos. No hay costos ocultos ni suscripciones."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Qué relación tiene Arcanus con Tierras del Sur?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El equipo detrás de Arcanus Online está compuesto por miembros del staff que administraron Tierras del Sur, uno de los servidores de Argentum Online más populares y longevos de Argentina. Traemos toda esa experiencia para crear un juego mejor y más estable."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Qué requisitos necesito para jugar?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Arcanus Online funciona en casi cualquier PC con Windows 7 o superior. Los requisitos mínimos son: Intel Core i3, 4 GB de RAM y una tarjeta gráfica compatible con DirectX 9.0c. Gracias a nuestro motor optimizado, incluso equipos antiguos pueden correrlo de manera fluida."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿El juego tiene Pay-to-Win o microtransacciones?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Arcanus Online es 100% gratuito y no tiene mecánicas Pay-to-Win. Todo el contenido del juego es accesible para todos los jugadores por igual. Las donaciones son voluntarias y solo ofrecen beneficios estéticos que no afectan la competitividad."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Cuántos jugadores tiene Arcanus Online?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Arcanus Online cuenta con una comunidad activa y creciente. Nuestro servidor tiene jugadores conectados las 24 horas y organizamos eventos semanales. Unite al Discord para ver la actividad en tiempo real y conectar con otros jugadores."
+                      }
+                }
+          ]
+    }
+    </script>
+    <!-- /BUILD:FAQ_SCHEMA -->
+
+    <!-- Schema.org para Breadcrumbs -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://arcanusonline.com/"
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="css/style.min.css?v=914507f2">
+    <!-- Preload de recursos críticos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" type="image/webp" imagesrcset="img/portada-mobile.webp 600w, img/portada.webp 1120w" imagesizes="(max-width: 720px) 400px, 1120px" fetchpriority="high">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" media="print" data-async-css>
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+</head>
+
+<body>
+    <!-- BUILD:HEADER -->
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+    <header>
+        <nav class="container top-nav" aria-label="Navegación principal">
+            <a href="/" class="logo-wrap" aria-label="Ir al inicio de Arcanus Online">
+                <span class="logo">Arcanus Online</span>
+                <span class="logo-subtitle">MMORPG medieval argentino</span>
+            </a>
+
+            <ul class="nav-menu" id="main-menu">
+                <li><a href="/#hero">Inicio</a></li>
+                <li><a href="/#noticias">Noticias</a></li>
+                <li><a href="/wiki/">Wiki</a></li>
+                <li><a href="/#gallery">Galería</a></li>
+                <li><a href="/reglamento.html">Reglas</a></li>
+                <li><a href="/colaborar.html">Colaborar</a></li>
+                <li><a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="/#descarga" class="nav-cta-download"><i class="fas fa-download" aria-hidden="true"></i> Descargar</a></li>
+            </ul>
+            <button type="button" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+        </nav>
+    </header>
+    <!-- /BUILD:HEADER -->
+
+    <main id="main-content">
+        <!-- 1. PORTADA - arte de la pantalla de inicio del cliente -->
+        <section id="hero" class="portada">
+            <div class="hero-content">
+                <h1><span class="solo-lector">Arcanus Online: </span>El Argentum Online clásico, con motor renovado</h1>
+                <p class="hero-story">Las mecánicas e intervalos de Tierras del Sur a más de 150 FPS. Gratis y sin Pay-to-Win.</p>
+
+                <!-- BUILD:HERO_CTA -->
+                <div class="hero-cta">
+                    <a href="#descarga" class="btn btn-large download-btn github-btn"
+                        aria-label="Descargar Arcanus Online v0.9.0.1001">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        <span class="download-info">
+                            <strong>Descargar Gratis</strong><br>
+                            <small>v0.9.0.1001 - Windows - 100% Seguro</small>
+                        </span>
+                    </a>
+                    <a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-large discord-button"
+                        aria-label="Unirse al servidor de Discord de Arcanus Online">
+                        <i class="fab fa-discord" aria-hidden="true"></i> Unirse al Discord
+                    </a>
+                </div>
+                <!-- /BUILD:HERO_CTA -->
+                <p class="estado" id="estado" role="status" hidden></p>
+            </div>
+        </section>
+
+
+
+        <!-- 2. PORTAL: menú lateral + noticias -->
+        <div class="portal container">
+        <!-- BUILD:SIDEBAR -->
+        <aside class="side" aria-label="Accesos rápidos">
+            <div class="side-panel">
+                <h2>Comenzar a jugar</h2>
+                <p>Instalá el cliente y creá tu personaje. Es gratis.</p>
+                <a href="/#descarga" class="btn github-btn">Descargar</a>
+                <a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer" class="btn">Entrar al Discord</a>
+                <p class="side-note">Versión v0.9.0.1001 para Windows</p>
+            </div>
+            <nav class="side-panel" aria-label="Menú del juego">
+                <h2>Arcanus Online</h2>
+                <ul class="side-menu">
+                    <li><a href="/descargar-argentum-online.html">Cómo instalar</a></li>
+                    <li><a href="/#about">Qué es Arcanus</a></li>
+                    <li><a href="/wiki/">Wiki</a></li>
+                    <li><a href="https://stats.arcanusonline.com/" target="_blank" rel="noopener noreferrer">Estadísticas</a></li>
+                    <li><a href="/reglamento.html">Reglamento</a></li>
+                    <li><a href="/#faq">Preguntas frecuentes</a></li>
+                    <li><a href="/colaborar.html">Colaborar</a></li>
+                    <li><a href="https://discord.com/channels/860283261539450881/861762307172597790" target="_blank" rel="noopener noreferrer">Soporte</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- /BUILD:SIDEBAR -->
+
+        <section id="noticias">
+            <header class="section-header">
+                <h2>Últimas noticias</h2>
+                <p>Novedades, eventos y actualizaciones de Arcanus Online</p>
+            </header>
+            <div class="news-grid" id="news-grid">
+                <!-- BUILD:NOTICIAS -->
+                <article class="news-card" data-news-id="4">
+                    <div class="news-card-image"><img src="img/6.webp" alt="¡Actualización de Balance!" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <div class="news-card-body">
+                        <div class="news-card-top">
+                            <span class="news-card-category">Notas del parche</span>
+                            <span class="news-card-date">18 MAR 2026</span>
+                        </div>
+                        <h3 class="news-card-title">¡Actualización de Balance!</h3>
+                        <p class="news-card-excerpt">Queremos contarles que en los últimos meses hemos trabajado mucho sobre clases, armas, hechizos, resistencia mágica, objetos y bonificadores de raza para seguir mejorando el balance general del juego.</p>
+                        <div class="news-card-footer">
+                            <span class="news-card-author">por Aygron</span>
+                            <button type="button" class="news-card-readmore" data-news-id="4" aria-label="Leer noticia: ¡Actualización de Balance!">Leer más &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card" data-news-id="1">
+                    <div class="news-card-image"><img src="img/4.webp" alt="¡Bienvenidos a todos los que se suman día a día a nuestra comunidad! ⚔️" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <div class="news-card-body">
+                        <div class="news-card-top">
+                            <span class="news-card-category">Comunidad</span>
+                            <span class="news-card-date">10 MAR 2026</span>
+                        </div>
+                        <h3 class="news-card-title">¡Bienvenidos a todos los que se suman día a día a nuestra comunidad! ⚔️</h3>
+                        <p class="news-card-excerpt">Si recién nos conocés: somos un proyecto con la esencia de TDS1 y un motor gráfico renovado. Te contamos cómo crear tu personaje, llegar al nivel máximo y empezar a agitar.</p>
+                        <div class="news-card-footer">
+                            <span class="news-card-author">por Aygron</span>
+                            <button type="button" class="news-card-readmore" data-news-id="1" aria-label="Leer noticia: ¡Bienvenidos a todos los que se suman día a día a nuestra comunidad! ⚔️">Leer más &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card" data-news-id="2">
+                    <div class="news-card-image"><img src="img/1.webp" alt="Convocatoria abierta – Equipo Arcanus Online" width="400" height="400" loading="lazy" decoding="async"></div>
+                    <div class="news-card-body">
+                        <div class="news-card-top">
+                            <span class="news-card-category">Comunidad</span>
+                            <span class="news-card-date">12 NOV 2025</span>
+                        </div>
+                        <h3 class="news-card-title">Convocatoria abierta – Equipo Arcanus Online</h3>
+                        <p class="news-card-excerpt">¿Querés formar parte del desarrollo de Arcanus Online? Estamos incorporando nuevos colaboradores para distintas áreas del proyecto.</p>
+                        <div class="news-card-footer">
+                            <span class="news-card-author">por Aygron</span>
+                            <button type="button" class="news-card-readmore" data-news-id="2" aria-label="Leer noticia: Convocatoria abierta – Equipo Arcanus Online">Leer más &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card news-card-hidden" data-news-id="3">
+                    <div class="news-card-image"><img src="img/fondo_banner.webp" alt="Nota del equipo de Arcanus Online" width="1568" height="896" loading="lazy" decoding="async"></div>
+                    <div class="news-card-body">
+                        <div class="news-card-top">
+                            <span class="news-card-category">Comunidad</span>
+                            <span class="news-card-date">16 OCT 2025</span>
+                        </div>
+                        <h3 class="news-card-title">Nota del equipo de Arcanus Online</h3>
+                        <p class="news-card-excerpt">Queremos contarles algo con total transparencia.</p>
+                        <div class="news-card-footer">
+                            <span class="news-card-author">por Aygron</span>
+                            <button type="button" class="news-card-readmore" data-news-id="3" aria-label="Leer noticia: Nota del equipo de Arcanus Online">Leer más &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+                <button type="button" class="news-show-more" id="news-show-more">
+                    <i class="fas fa-newspaper" aria-hidden="true"></i> Ver noticias anteriores (1 más)
+                </button>
+                <!-- /BUILD:NOTICIAS -->
+            </div>
+        </section>
+        </div>
+
+        <!-- BUILD:ABOUT -->
+        <!-- 2. ¿QUÉ ES? - Explica el juego en tarjetas escaneables -->
+        <section id="about" class="container">
+            <header class="section-header">
+                <h2>¿Qué es Arcanus Online?</h2>
+                <p>El sucesor espiritual de Tierras del Sur, hecho por parte de su staff</p>
+            </header>
+            <div class="about-cards-grid">
+                <article class="about-pillar-card">
+                    <div class="about-pillar-icon" aria-hidden="true"><i class="fas fa-crown"></i></div>
+                    <h3>Un MMORPG argentino con raíces en Argentum Online</h3>
+                    <p><strong>Argentum Online</strong> marcó a toda una generación. Arcanus lo continúa con parte del staff que llevó adelante <strong>Tierras del Sur</strong>: combate entre jugadores, clases profundas y una economía movida por la comunidad.</p>
+                </article>
+                <article class="about-pillar-card">
+                    <div class="about-pillar-icon" aria-hidden="true"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Las mismas mecánicas e intervalos que amás</h3>
+                    <p>Mantenemos los <strong>gráficos originales, las fórmulas de combate y los intervalos exactos</strong>. Si jugaste AO o Tierras del Sur, te vas a sentir en casa desde el primer minuto.</p>
+                </article>
+                <article class="about-pillar-card">
+                    <div class="about-pillar-icon" aria-hidden="true"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Motor gráfico renovado para un rendimiento superior</h3>
+                    <p>El cliente clásico sufría en los agites masivos. El nuestro usa un <strong>motor gráfico renovado</strong> que supera los <strong>150 FPS</strong> sin perder el aspecto de siempre.</p>
+                </article>
+                <article class="about-pillar-card">
+                    <div class="about-pillar-icon" aria-hidden="true"><i class="fas fa-users"></i></div>
+                    <h3>Desarrollo continuo basado en la comunidad</h3>
+                    <p>Las mejoras salen de las <strong>sugerencias y votaciones en Discord</strong>. El balance, los eventos y el contenido nuevo se deciden junto a los jugadores.</p>
+                </article>
+                <article class="about-pillar-card about-pillar-wide">
+                    <div class="about-pillar-icon" aria-hidden="true"><i class="fas fa-compass"></i></div>
+                    <h3>¿Para quién es Arcanus Online?</h3>
+                    <p>Para quien extraña Tierras del Sur, para quien quiere volver a <strong>jugar Argentum Online</strong> y para quien busca un <strong>MMORPG 2D gratuito</strong> con PvP competitivo. Se descarga gratis para Windows.</p>
+                </article>
+            </div>
+            <div class="about-guide-strip">
+                <p>¿Buscás un <strong>servidor activo de Argentum Online en 2026</strong> sin lag ni Pay-to-Win?</p>
+                <a href="servidores-argentum-online.html" class="about-guide-link">
+                    Conocé qué hace diferente a Arcanus Online <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+        <!-- /BUILD:ABOUT -->
+
+        <!-- Modal de noticia completa -->
+        <div id="news-modal" class="news-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+            <div class="news-modal-overlay" data-news-close></div>
+            <div class="news-modal-content">
+                <button type="button" class="news-modal-close" data-news-close aria-label="Cerrar noticia">&times;</button>
+                <div class="news-modal-header">
+                    <span class="news-modal-category" id="modal-category"></span>
+                    <span class="news-modal-date" id="modal-date"></span>
+                </div>
+                <h2 id="modal-title">Detalle de noticia</h2>
+                <div class="news-modal-image" id="modal-image-wrap">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="news-modal-body" id="modal-body"></div>
+                <div class="news-modal-footer">
+                    <div class="news-modal-meta-actions">
+                        <span id="modal-author"></span>
+                        <button type="button" class="news-copy-link-btn" id="news-copy-link">
+                            <i class="fas fa-link" aria-hidden="true"></i> <span>Copiar enlace</span>
+                        </button>
+                    </div>
+                    <div class="news-modal-social">
+                        <span>MÁS MANERAS DE CONECTAR:</span>
+                        <a href="https://www.facebook.com/ArcanusOnline/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.twitch.tv/arcanusonline" target="_blank" rel="noopener noreferrer" aria-label="Twitch"><i class="fab fa-twitch" aria-hidden="true"></i></a>
+                        <a href="https://x.com/ArcanusOnline_" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@ArcanusOnline" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fab fa-discord" aria-hidden="true"></i></a>
+                        <a href="https://instagram.com/arcanusonline" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. GALERÍA - Capturas in-game + Contenido en redes -->
+        <section id="gallery" class="container">
+            <header class="section-header">
+                <h2>Galería y Contenido</h2>
+                <p>Capturas reales del juego, agites masivos y streams de la comunidad</p>
+            </header>
+
+            <div class="gallery-screenshots-grid" aria-label="Capturas reales de Arcanus Online">
+                <button type="button" class="gallery-shot" data-lightbox-index="1" aria-label="Ver captura 1: Combate PvP en Arcanus Online">
+                    <img src="img/1.webp" width="400" height="400" alt="Combate PvP entre jugadores en Arcanus Online" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Agites PvP</span>
+                </button>
+                <button type="button" class="gallery-shot" data-lightbox-index="2" aria-label="Ver captura 2: Batallas multitudinarias">
+                    <img src="img/2.webp" width="400" height="400" alt="Batalla multitudinaria en zona de conflicto" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Batallas Masivas</span>
+                </button>
+                <button type="button" class="gallery-shot" data-lightbox-index="4" aria-label="Ver captura 4: Eventos con la comunidad">
+                    <img src="img/4.webp" width="400" height="400" alt="Evento oficial con el staff y jugadores en Arcanus Online" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Eventos Oficiales</span>
+                </button>
+                <button type="button" class="gallery-shot" data-lightbox-index="6" aria-label="Ver captura 6: Combate y hechizos clásicos">
+                    <img src="img/6.webp" width="400" height="400" alt="Lanzamiento de hechizos y PvP clásico en Arcanus Online" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Magia &amp; Drop</span>
+                </button>
+                <button type="button" class="gallery-shot" data-lightbox-index="3" aria-label="Ver captura 3: Mazmorras y tesoros">
+                    <img src="img/3.webp" width="400" height="400" alt="Exploración de mazmorras en Arcanus Online" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Mazmorras</span>
+                </button>
+                <button type="button" class="gallery-shot" data-lightbox-index="8" aria-label="Ver captura 8: Exploración del mundo abierto">
+                    <img src="img/8.webp" width="400" height="400" alt="Mundo abierto y exploración en Arcanus Online" loading="lazy" decoding="async">
+                    <span class="gallery-shot-caption"><i class="fas fa-expand" aria-hidden="true"></i> Mundo Abierto</span>
+                </button>
+            </div>
+
+            <div class="gallery-social-grid">
+                <a href="https://www.instagram.com/explore/search/keyword/?q=%23arcanusonline" target="_blank" rel="noopener noreferrer" class="gallery-social-card gallery-instagram">
+                    <div class="gallery-social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="gallery-social-info">
+                        <h3>Instagram</h3>
+                        <p>Capturas, clips y novedades de la comunidad</p>
+                        <span class="gallery-social-hashtag">#arcanusonline</span>
+                    </div>
+                    <i class="fas fa-external-link-alt gallery-social-arrow"></i>
+                </a>
+                <a href="https://www.youtube.com/results?search_query=arcanus+online" target="_blank" rel="noopener noreferrer" class="gallery-social-card gallery-youtube">
+                    <div class="gallery-social-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <div class="gallery-social-info">
+                        <h3>YouTube</h3>
+                        <p>Videos de gameplay, guías y PvP competitivo</p>
+                        <span class="gallery-social-hashtag">Arcanus Online</span>
+                    </div>
+                    <i class="fas fa-external-link-alt gallery-social-arrow"></i>
+                </a>
+                <a href="https://www.twitch.tv/directory/category/arcanus-online" target="_blank" rel="noopener noreferrer" class="gallery-social-card gallery-twitch">
+                    <div class="gallery-social-icon">
+                        <i class="fab fa-twitch"></i>
+                    </div>
+                    <div class="gallery-social-info">
+                        <h3>Twitch</h3>
+                        <p>Streams en vivo y eventos del servidor</p>
+                        <span class="gallery-social-hashtag">Ver canales y streams</span>
+                    </div>
+                    <i class="fas fa-external-link-alt gallery-social-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- BUILD:DESCARGA -->
+        <!-- 6. DESCARGA + REQUISITOS - CTA principal -->
+        <section id="descarga" class="container">
+            <header class="section-header">
+                <h2>Descargar Arcanus Online Gratis</h2>
+                <p>Elegí tu método de descarga preferido y empezá a jugar en minutos</p>
+            </header>
+
+            <div class="download-section-main">
+                <div class="security-notice">
+                    <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                    <span>Todos nuestros archivos son 100% seguros. Verificados por VirusTotal.</span>
+                </div>
+
+                <div class="download-primary-wrap">
+                    <span class="download-recommended-tag"><i class="fas fa-star" aria-hidden="true"></i> Recomendado &middot; Descarga directa oficial</span>
+                    <a href="https://github.com/ArcanusOnline/CLI_Releases/releases/download/v0.0.1/ArcanusSetup.0.9.0.1001.exe"
+                        class="btn btn-large download-btn download-btn-primary github-btn" target="_blank" rel="noopener noreferrer"
+                        aria-label="Descargar Arcanus Online desde GitHub - Versión estable v0.9.0.1001">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                        <span class="download-info">
+                            <strong>Descargar Instalador</strong><br>
+                            <small>Versión v0.9.0.1001 - 100% Seguro</small>
+                        </span>
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="download-mirrors-wrap">
+                    <p class="download-mirrors-label">Mirrors alternativos</p>
+                    <div class="download-buttons download-mirrors-grid">
+                        <a href="https://mega.nz/file/T0kW0SLK#aAj36cDWHX7jpszoaAHltLzJpnQv_Lsp07R37lY3Bro"
+                            class="btn download-btn download-btn-mirror mega-btn" target="_blank" rel="noopener noreferrer"
+                            aria-label="Descargar Arcanus Online con MEGA - Nube cifrada y almacenamiento seguro">
+                            <i class="fas fa-cloud" aria-hidden="true"></i>
+                            <span class="download-info">
+                                <strong>Descargar con MEGA</strong><br>
+                                <small>Nube cifrada y almacenamiento seguro</small>
+                            </span>
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.mediafire.com/file/ki6zj54wpljyy4l/ArcanusSetup.0.9.0.1001.exe/file"
+                            class="btn download-btn download-btn-mirror mediafire-btn" target="_blank" rel="noopener noreferrer"
+                            aria-label="Descargar Arcanus Online con MediaFire - Descarga directa y rápida">
+                            <i class="fas fa-cloud-download-alt" aria-hidden="true"></i>
+                            <span class="download-info">
+                                <strong>Descargar con MediaFire</strong><br>
+                                <small>Descarga directa y rápida</small>
+                            </span>
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="security-buttons">
+                    <h3><i class="fas fa-shield-virus" aria-hidden="true"></i> Verificación de Seguridad</h3>
+                    <p>Comprueba la seguridad de nuestros archivos en VirusTotal:</p>
+                    <div class="security-grid">
+                        <a href="https://www.virustotal.com/gui/file/47719b20772b0b4b6fcaa4b30ef0221242e726e640de033238741ab36792231f"
+                            target="_blank" rel="noopener noreferrer" class="security-btn virustotal-btn"
+                            aria-label="Ver análisis de VirusTotal del Instalador">
+                            <i class="fas fa-virus" aria-hidden="true"></i>
+                            <span>
+                                <strong>Instalador</strong><br>
+                                <small>Análisis completo</small>
+                            </span>
+                            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                        </a>
+
+                        <a href="https://www.virustotal.com/gui/file/a6338fb4c5883f253b272d83542a9fe26916f52e33feefba101f35e0f8c96fc1"
+                            target="_blank" rel="noopener noreferrer" class="security-btn virustotal-btn"
+                            aria-label="Ver análisis de VirusTotal del Cliente">
+                            <i class="fas fa-virus" aria-hidden="true"></i>
+                            <span>
+                                <strong>Cliente del Juego</strong><br>
+                                <small>Análisis completo</small>
+                            </span>
+                            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <header class="section-header">
+                <h2>Requisitos del Sistema</h2>
+                <p>Configuración mínima y recomendada para jugar Arcanus Online</p>
+            </header>
+            <div class="requirements-grid">
+                <article class="req-card">
+                    <h3><i class="fas fa-desktop" aria-hidden="true"></i> Mínimos</h3>
+                    <ul>
+                        <li><strong>SO:</strong> Windows 7/8/10/11 (64-bit)</li>
+                        <li><strong>Procesador:</strong> Intel Core i3 o AMD equivalente</li>
+                        <li><strong>Memoria:</strong> 4 GB RAM</li>
+                        <li><strong>Gráficos:</strong> DirectX 9.0c compatible</li>
+                        <li><strong>DirectX:</strong> Versión 9.0c</li>
+                        <li><strong>Red:</strong> Conexión a internet</li>
+                        <li><strong>Almacenamiento:</strong> 2 GB espacio disponible</li>
+                    </ul>
+                </article>
+                <article class="req-card">
+                    <h3><i class="fas fa-rocket" aria-hidden="true"></i> Recomendados</h3>
+                    <ul>
+                        <li><strong>SO:</strong> Windows 10/11 (64-bit)</li>
+                        <li><strong>Procesador:</strong> Intel Core i5 o AMD Ryzen 5</li>
+                        <li><strong>Memoria:</strong> 8 GB RAM</li>
+                        <li><strong>Gráficos:</strong> NVIDIA GTX 660 / AMD Radeon HD 7870</li>
+                        <li><strong>DirectX:</strong> Versión 11</li>
+                        <li><strong>Red:</strong> Conexión banda ancha</li>
+                        <li><strong>Almacenamiento:</strong> 4 GB espacio disponible (SSD recomendado)</li>
+                    </ul>
+                </article>
+            </div>
+            <div class="req-note">
+                <i class="fas fa-info-circle" aria-hidden="true"></i>
+                <p>Arcanus Online utiliza un motor gráfico optimizado que funciona en la mayoría de PCs modernos y muchos equipos antiguos. Recomendamos usar <strong>SSD</strong> para tiempos de carga más rápidos.</p>
+            </div>
+        </section>
+        <!-- /BUILD:DESCARGA -->
+
+        <!-- BUILD:FAQ -->
+        <!-- 5. FAQ - Resolver dudas -->
+        <section id="faq" class="container">
+            <header class="section-header">
+                <h2>Preguntas Frecuentes sobre Arcanus Online</h2>
+                <p>Resolvé tus dudas sobre el juego, la descarga y la comunidad</p>
+            </header>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Arcanus Online es lo mismo que Argentum Online?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Arcanus Online está basado en Argentum Online y mantiene sus mecánicas, gráficos e intervalos clásicos. Es el sucesor espiritual desarrollado por el staff de Tierras del Sur, con un motor gráfico renovado para mejor rendimiento. Si jugaste AO, te vas a sentir como en casa.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Cómo descargo Arcanus Online gratis?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Podés descargar Arcanus Online completamente gratis desde nuestra página. Ofrecemos el instalador por GitHub, MEGA y MediaFire. Solo descargá, instalá y creá tu cuenta para empezar a jugar en minutos. No hay costos ocultos ni suscripciones.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Qué relación tiene Arcanus con Tierras del Sur?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El equipo detrás de Arcanus Online está compuesto por miembros del staff que administraron Tierras del Sur, uno de los servidores de Argentum Online más populares y longevos de Argentina. Traemos toda esa experiencia para crear un juego mejor y más estable.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Qué requisitos necesito para jugar?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Arcanus Online funciona en casi cualquier PC con Windows 7 o superior. Los requisitos mínimos son: Intel Core i3, 4 GB de RAM y una tarjeta gráfica compatible con DirectX 9.0c. Gracias a nuestro motor optimizado, incluso equipos antiguos pueden correrlo de manera fluida.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿El juego tiene Pay-to-Win o microtransacciones?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Arcanus Online es 100% gratuito y no tiene mecánicas Pay-to-Win. Todo el contenido del juego es accesible para todos los jugadores por igual. Las donaciones son voluntarias y solo ofrecen beneficios estéticos que no afectan la competitividad.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>¿Cuántos jugadores tiene Arcanus Online?</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Arcanus Online cuenta con una comunidad activa y creciente. Nuestro servidor tiene jugadores conectados las 24 horas y organizamos eventos semanales. Unite al Discord para ver la actividad en tiempo real y conectar con otros jugadores.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /BUILD:FAQ -->
+
+
+    </main>
+
+    <!-- BUILD:FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>SÍGUENOS</h4>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/arcanusonline" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Arcanus Online"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.threads.net/@arcanusonline" target="_blank" rel="noopener noreferrer" aria-label="Threads de Arcanus Online"><i class="fab fa-threads" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/ArcanusOnline/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Arcanus Online"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://x.com/ArcanusOnline_" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) de Arcanus Online"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@ArcanusOnline" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Arcanus Online"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.twitch.tv/arcanusonline" target="_blank" rel="noopener noreferrer" aria-label="Twitch de Arcanus Online"><i class="fab fa-twitch" aria-hidden="true"></i></a>
+                        <a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer" aria-label="Discord oficial de Arcanus Online"><i class="fab fa-discord" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>EXPLORAR</h4>
+                    <ul>
+                        <li><a href="/descargar-argentum-online.html">Descargar Argentum Online (PC)</a></li>
+                        <li><a href="/servidores-argentum-online.html">Servidores de Argentum Online</a></li>
+                        <li><a href="/#faq">Preguntas Frecuentes</a></li>
+                        <li><a href="/colaborar.html">Colaborar</a></li>
+                        <li><a href="https://discord.com/invite/DYFFeHKyw7" target="_blank" rel="noopener noreferrer">Soporte (Discord)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>LEGAL Y COMUNIDAD</h4>
+                    <ul>
+                        <li><a href="/reglamento.html">Reglas del Juego</a></li>
+                        <li><a href="/terminos.html">Términos de Servicio</a></li>
+                        <li><a href="/privacidad.html">Política de Privacidad</a></li>
+                        <li><a href="/politica-contribucion.html">Política de Contribuciones</a></li>
+                        <li><a href="/arrepentimiento.html">Botón de arrepentimiento</a></li>
+                    </ul>
+                    <p class="footer-about-mini">MMORPG 2D gratuito basado en Argentum Online, creado por referentes de Tierras del Sur. Motor renovado +150 FPS, intervalos clásicos y comunidad activa.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arcanus Online. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- /BUILD:FOOTER -->
+
+    <script src="js/main.js?v=686e9bee" defer></script>
+
+    <!-- The Lightbox -->
+    <div id="myLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Galería de capturas de Arcanus Online" tabindex="-1">
+        <button type="button" class="close cursor" data-lightbox-close aria-label="Cerrar galería de imágenes">&times;</button>
+        <div class="lightbox-content-container">
+            <div class="mySlides">
+                <figure>
+                    <img src="img/1.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Combate PvP entre jugadores en Arcanus Online">
+                    <figcaption>Combate PvP épico - Enfrentate a jugadores de todo el mundo</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/2.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Batalla multitudinaria en zona de conflicto">
+                    <figcaption>Batallas multitudinarias - Vive enfrentamientos intensos en tiempo real</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/3.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Exploración de mazmorras y búsqueda de tesoros">
+                    <figcaption>Mazmorras épicas - Encuentra tesoros legendarios</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/4.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Evento oficial con jugadores y staff">
+                    <figcaption>Eventos oficiales - Comercia, socializa y agita junto a la comunidad</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/5.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Sistema de habilidades y magia">
+                    <figcaption>Sistema de habilidades - Domina poderes arcanos</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/6.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Eventos masivos y jefes">
+                    <figcaption>Eventos masivos - Enfrenta jefes y combates intensos</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/7.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Sistema de crafteo y economía">
+                    <figcaption>Crafteo avanzado - Crea objetos únicos</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/8.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Mundo abierto y exploración">
+                    <figcaption>Mundo abierto - Explora mapas clásicos</figcaption>
+                </figure>
+            </div>
+            <div class="mySlides">
+                <figure>
+                    <img src="img/9.webp" width="400" height="400" loading="lazy" decoding="async" class="lightbox-image" alt="Comunidad y eventos sociales">
+                    <figcaption>Comunidad activa - Participa en eventos exclusivos</figcaption>
+                </figure>
+            </div>
+            <button type="button" class="prev" data-lightbox-step="-1" aria-label="Imagen anterior">&#10094;</button>
+            <button type="button" class="next" data-lightbox-step="1" aria-label="Imagen siguiente">&#10095;</button>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+# Mientras la web siga en Netlify. Al pasar a Cloudflare (docs/HOSTING.md) este archivo se borra.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Protección contra iframes (evita que otros incrusten tu web)
+    X-Frame-Options = "DENY"
+    # Evita que el navegador adivine tipos de archivo
+    X-Content-Type-Options = "nosniff"
+    # Protección básica XSS
+    X-XSS-Protection = "1; mode=block"
+    # Privacidad en referidos
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    # HSTS sólido (fuerza HTTPS)
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    # Aislamiento de orígenes (COOP)
+    Cross-Origin-Opener-Policy = "same-origin"
+
+    # CSP endurecida: sin 'unsafe-inline' en scripts, permitiendo Cloudflare Web Analytics
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com;"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

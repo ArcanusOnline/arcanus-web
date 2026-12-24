@@ -1,0 +1,24 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# Dependencias y entornos (no deberían commitearse)
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Panel de administración (solo uso local, no se sube al deploy)
+admin/
+
+# Se generan solos
+dist/
+.wrangler/
